@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Intelligent Financial Portfolio Advisor</title>
+</head>
+<body>
+
+    <h2>Intelligent Financial Portfolio Advisor</h2>
+
+    <form action="/recommend-form" method="post">
+
+        <label>User ID:</label><br>
+        <input type="number" name="user_id" required><br><br>
+
+        <label>Age:</label><br>
+        <input type="number" name="age" required><br><br>
+
+        <label>Monthly Income (₹):</label><br>
+        <input type="number" name="income" required><br><br>
+
+        <label>Investment Amount (₹):</label><br>
+        <input type="number" name="investment_amount" required><br><br>
+
+        <label>Investment Duration (Years):</label><br>
+        <input type="number" name="duration" required><br><br>
+
+        <label>Financial Goal:</label><br>
+        <select name="goal" required>
+            <option value="wealth">Wealth Creation</option>
+            <option value="retirement">Retirement Planning</option>
+            <option value="savings">Short-Term Savings</option>
+        </select><br><br>
+
+        <label>Do you have an emergency fund?</label><br>
+        <select name="emergency_fund" required>
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+        </select><br><br>
+
+        <label>Total Investment Amount (₹):</label>
+        <input type="number" name="investment_amount" required>
+
+        <button type="submit">Get Portfolio Recommendation</button>
+
+    </form>
+
+</body>
+</html>
+
