@@ -129,13 +129,13 @@ npm start
 ## Screenshots
 
 ### Home Page
-(Add screenshot here)
+![Home Page](Homepage.png)
 
 ### Portfolio Recommendation
-(Add screenshot here)
+![Portfolio Recommendation](Recommendation.png)
 
 ### Admin Dashboard
-(Add screenshot here)
+![Admin Dashboard](Admindashboard.png)
 
 ## Learning Outcomes
 
